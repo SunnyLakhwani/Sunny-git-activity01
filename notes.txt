@@ -1,0 +1,4 @@
+Project Notes:
+Initial setup completed
+Git workflow practice
+Author: Sunny

@@ -1,0 +1,3 @@
+This is the main application file.
+It contains core logic of the project.
+Version: 1.0
